@@ -36,14 +36,14 @@
 **server.xml**\
 `<Host>`\
 &emsp;`<Context docBase="connest" path="/connest" reloadable="true" source="org.eclipse.jst.jee.server:connest">`\
-		`<Resource name="jdbc/connest" auth="Container" type="javax.sql.DataSource"`\
-			`driverClassName="com.mysql.jdbc.Driver"`\
-			`username="connest"`\
-			`password="connest"`\
-			`url="jdbc:mysql://virt-ocean:3306/connest"`\
-			`maxTotal="2"`\
-			`maxIdle="0"`\
-			`maxWaitMillis="30000"`\
-		`/>  `\
-	`</Context>`\
+&emsp;&emsp;`<Resource name="jdbc/connest" auth="Container" type="javax.sql.DataSource"`\
+&emsp;&emsp;&emsp;`driverClassName="com.mysql.jdbc.Driver"`\
+&emsp;&emsp;&emsp;`username="connest"`\
+&emsp;&emsp;&emsp;`password="connest"`\
+&emsp;&emsp;&emsp;`url="jdbc:mysql://virt-ocean:3306/connest"`\
+&emsp;&emsp;&emsp;`maxTotal="2"`\
+&emsp;&emsp;&emsp;`maxIdle="0"`\
+&emsp;&emsp;&emsp;`maxWaitMillis="30000"`\
+&emsp;&emsp;`/>  `\
+&emsp;`</Context>`\
 `</Host>`
