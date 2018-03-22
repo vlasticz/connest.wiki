@@ -34,16 +34,16 @@
 ***
 ### JNDI example
 **server.xml**
-`<Host>`
-	`<Context docBase="connest" path="/connest" reloadable="true" source="org.eclipse.jst.jee.server:connest">`
-		`<Resource name="jdbc/connest" auth="Container" type="javax.sql.DataSource"`
-			`driverClassName="com.mysql.jdbc.Driver"`
-			`username="connest"`
-			`password="connest"`
-			`url="jdbc:mysql://virt-ocean:3306/connest"`
-			`maxTotal="2"`
-			`maxIdle="0"`
-			`maxWaitMillis="30000"`
-		`/>  `
-	`</Context>`
+`<Host>`\
+	`<Context docBase="connest" path="/connest" reloadable="true" source="org.eclipse.jst.jee.server:connest">`\
+		`<Resource name="jdbc/connest" auth="Container" type="javax.sql.DataSource"`\
+			`driverClassName="com.mysql.jdbc.Driver"`\
+			`username="connest"`\
+			`password="connest"`\
+			`url="jdbc:mysql://virt-ocean:3306/connest"`\
+			`maxTotal="2"`\
+			`maxIdle="0"`\
+			`maxWaitMillis="30000"`\
+		`/>  `\
+	`</Context>`\
 `</Host>`
