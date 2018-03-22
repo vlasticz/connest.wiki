@@ -33,9 +33,9 @@
 
 ***
 ### JNDI example
-**server.xml**
+**server.xml**\
 `<Host>`\
-&ensp;`<Context docBase="connest" path="/connest" reloadable="true" source="org.eclipse.jst.jee.server:connest">`\
+&emsp;`<Context docBase="connest" path="/connest" reloadable="true" source="org.eclipse.jst.jee.server:connest">`\
 		`<Resource name="jdbc/connest" auth="Container" type="javax.sql.DataSource"`\
 			`driverClassName="com.mysql.jdbc.Driver"`\
 			`username="connest"`\
