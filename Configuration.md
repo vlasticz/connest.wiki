@@ -14,8 +14,8 @@
 ***
 ### Properties file
 **connest.properties**
-# Tue Mar 13 22:22:03 CET 2018
-# Connest properties file
+\# Tue Mar 13 22:22:03 CET 2018
+\# Connest properties file
 
 
 \# Use either JNDI or JDBC
