@@ -1,13 +1,13 @@
 ### Command line arguments
 **setenv.sh**
 
-`export CATALINA_OPTS="$CATALINA_OPTS
+`export CATALINA_OPTS="$CATALINA_OPTS`
 
--Dconnest.config.path=/opt/apache-tomcat-8.0.50/conf/connest.properties
--Dconnest.debug=true
-"
+`-Dconnest.config.path=/opt/apache-tomcat-8.0.50/conf/connest.properties`
+`-Dconnest.debug=true`
+`"`
 
-echo "Using CATALINA OPTS: $CATALINA_OPTS"`
+`echo "Using CATALINA OPTS: $CATALINA_OPTS"`
 
 
 ### Properties file
